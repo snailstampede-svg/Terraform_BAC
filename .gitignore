@@ -1,0 +1,10 @@
+# local terraform direcrtory
+.terraform/*
+
+# tf state files
+*.tfstate
+*.tfstate.*
+
+# tf variable files, may contain sensitive information
+*.tfvars
+iamadmin_accessKeys.csv
